@@ -1,4 +1,4 @@
-<!-- Every image below lives in /assets, so it can't break when an outside service goes down. -->
+<!-- Every image below except the skill icons lives in /assets, so it can't break when an outside service goes down. -->
 
 <p align="center">
   <img src="./assets/banner.svg" width="100%" alt="Abhinav Raj" />
@@ -14,17 +14,23 @@
   <a href="https://abhinavraj.me"><img src="./assets/badge-website.svg" height="28" alt="Website: abhinavraj.me" /></a>
 </p>
 
-<p align="center">
-  <img src="./assets/mission-log.svg" width="100%" alt="Mission Log. Sophomore at the University of Illinois Urbana-Champaign. Research interests: AI, Machine Learning, and Systems & High-Performance Computing (HPC). Grew up between India and Lagos, Nigeria." />
-</p>
+### 🪐 Mission Log
 
-<p align="center">
-  <img src="./assets/tech-constellation.svg" width="100%" alt="Tech Constellation. Languages: C++, C, MIPS Assembly, Python, Java, R. Tools: Docker, Linux, Bash, Git, VS Code." />
-</p>
+- 🔭 Sophomore at the University of Illinois Urbana-Champaign
+- 🤖 Research interests: **AI**, **Machine Learning**, and **Systems & High-Performance Computing (HPC)**
+- 🌍 Grew up between India and Lagos, Nigeria
 
-<p align="center">
-  <img src="./assets/battle-header.svg" width="100%" alt="Contribution Space Battle" />
-</p>
+### 🌌 Tech Constellation
+
+**Languages**
+
+<p><img src="https://skillicons.dev/icons?i=cpp,c&theme=dark" alt="C++, C" /><img src="./assets/mips.svg" height="48" alt="MIPS Assembly" /><img src="https://skillicons.dev/icons?i=py,java,r&theme=dark" alt="Python, Java, R" /></p>
+
+**Tools**
+
+<p><img src="https://skillicons.dev/icons?i=docker,linux,bash,git,vscode&theme=dark" alt="Docker, Linux, Bash, Git, VS Code" /></p>
+
+### 🚀 Contribution Space Battle
 
 <p align="center">
   <img src="./assets/space-shooter.gif" width="100%" alt="My GitHub contribution graph as a space shooter game" />
